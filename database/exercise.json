@@ -1,0 +1,17 @@
+[
+    {
+        "id": "1",
+        "text": "Push-ups",
+        "done": false
+    },
+    {
+        "id": "2",
+        "text": "Squats",
+        "done": false
+    },
+    {
+        "id": "7ad2b3d0-e2f4-4dfe-8e13-20a9bacbc688",
+        "text": "running",
+        "done": "true"
+    }
+]
